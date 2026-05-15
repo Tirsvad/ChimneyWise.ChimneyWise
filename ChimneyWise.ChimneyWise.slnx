@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Application/ChimneyWise.ChimneyWise.Application.csproj" />
+    <Project Path="src/Domain/ChimneyWise.ChimneyWise.Domain.csproj" />
+    <Project Path="src/Infrastructure.Data/ChimneyWise.ChimneyWise.Infrastructure.Data.csproj" />
+    <Project Path="src/Infrastructure/ChimneyWise.ChimneyWise.Infrastructure.csproj" />
+    <Project Path="src/Web/ChimneyWise.ChimneyWise.Web.Client/ChimneyWise.ChimneyWise.Web.Client.csproj" />
+    <Project Path="src/Web/ChimneyWise.ChimneyWise.Web/ChimneyWise.ChimneyWise.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Application.Tests/ChimneyWise.ChimneyWise.Application.Tests.csproj" />
+    <Project Path="tests/Domain.Tests/ChimneyWise.ChimneyWise.Domain.Tests.csproj" />
+    <Project Path="tests/Infrastructure.Data.Tests/ChimneyWise.ChimneyWise.Infrastructure.Data.Tests.csproj" />
+    <Project Path="tests/Infrastructure.Tests/ChimneyWise.ChimneyWise.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
