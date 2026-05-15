@@ -1,52 +1,46 @@
 ---
 description: 'Business Model Canvas (BMC) quality requirements and template for project documentation.'
-applyTo: '**/docs/bmc.*.md'
+applyTo: '/docs/bmc.md' and '/docs/bmc.*.md'
 ---
 
 # Business Model Canvas (BMC) Instructions
-
 This instruction file provides a template and quality criteria for documenting Business Model Canvas (BMC) diagrams in markdown format. 
 Use this as a starting point for any project requiring a BMC. Replace all placeholders in the table with project-specific content.
 
 ## General Instructions
-
 - Use this template for all BMC documentation in markdown format.
 - Replace all bracketed placeholders in the table with project-specific information.
 - Store BMC files in the centralized repository.
 - Review and approve BMCs with relevant stakeholders before acceptance.
 
 ## Best Practices
-
 - Clearly define all nine BMC building blocks.
 - Use clear, concise, and business-oriented language.
 - Document all assumptions and dependencies.
 - Ensure visuals and layout are consistent and easy to understand.
 
 ## Code Standards
-
 - Each BMC must have a unique version identifier and a documented change log.
 - Use the provided HTML table layout for consistency.
 
 ### File Naming
-- Name files in lowercase, using digits for version, following the pattern: `qc-bmc.xxxx.md` (e.g., `qc-bmc.0001.md`).
+- Name files in lowercase, using digits for version, following the pattern: `bmc.md` (e.g., `bmc.md`).
 
 ## Common Patterns
 ### Good Example
 ```markdown
+# Business Model Canvas (BMC) for [Insert Project Name]
+
 ## Metadata
 | Key               | Value                             |
 |-------------------|-----------------------------------|
-| Id                | QC-BMC                            |
+| Id                | BMC                               |
 | crossReference    |                                   |
-
-## Version
-- **Version**: 0001
-- **Date**: 2026-01-20
 
 ## Version Log
 | Version | Date       | Description              | Author     |
 |---------|------------|--------------------------|------------|
-| 0001    | 2026-01-20 | Initial                  | project owner |
+| 0001    | 2026-01-20 | Initial                  | <Insert Author Name> |
 
 ```
 
@@ -161,31 +155,15 @@ Use this as a starting point for any project requiring a BMC. Replace all placeh
 </table>
 ```
 
-### Bad Example
-  
-```
-## Business Model Canvas Components
-| Key Partners         | Key Activities         | Key Resources         |
-|----------------------|-----------------------|----------------------|
-| [Partner 1]<br>[Partner 2]<br>[Partner 3]<br>[Partner 4] | [Activity 1]<br>[Activity 2]<br>[Activity 3]<br>[Activity 4] | [Resource 1]<br>[Resource 2]<br>[Resource 3]<br>[Resource 4] |
-
-| Value Propositions   | Customer Relationships | Channels             |
-|----------------------|-----------------------|----------------------|
-| [Value Proposition 1]<br>[Value Proposition 2]<br>[Value Proposition 3]<br>[Value Proposition 4] | [Relationship 1]<br>[Relationship 2]<br>[Relationship 3] | [Channel 1]<br>[Channel 2]<br>[Channel 3]<br>[Channel 4] |
-
-| Customer Segments    | Cost Structure         | Revenue Streams      |
-|----------------------|-----------------------|----------------------|
-| [Segment 1]<br>[Segment 2]<br>[Segment 3]<br>[Segment 4] | [Cost 1]<br>[Cost 2]<br>[Cost 3]<br>[Cost 4] | [Revenue 1]<br>[Revenue 2]<br>[Revenue 3] |
-```
-
-
 ## Validation
-
 - Review BMCs for completeness, clarity, and correct use of the template.
 - Verify that all placeholders are replaced with project-specific content.
 
 ## Maintenance
-
 - Update the version and change log for major changes.
 - Regularly review BMCs for accuracy and relevance.
 
+## Language
+- Professional
+- English
+- If product owner domain language is different, use that language for the diagram content while maintaining English for metadata and versioning. And save the file with a language code suffix (e.g., `bmc.da.md` for Danish). So now we have two files: `bmc.md` (English) and `bmc.da.md` (Danish).

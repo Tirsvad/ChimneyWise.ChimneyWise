@@ -41,7 +41,7 @@ dotnet_search_reference_assemblies = true
 # Organize usings
 dotnet_separate_import_directive_groups = true
 dotnet_sort_system_directives_first = true
-file_header_template = Copyright (c) 2026 ChimneyWise. All rights reserved. \n No warranty, explicit or implicit, provided.
+file_header_template = Copyright (c) 2026 Tirsvad and its affiliates. All rights reserved. \n No warranty, explicit or implicit, provided.
 
 # this. and Me. preferences
 dotnet_style_qualification_for_event = false:suggestion
@@ -256,3 +256,10 @@ dotnet_naming_style.begins_with_i.required_prefix = I
 dotnet_naming_style.begins_with_i.required_suffix = 
 dotnet_naming_style.begins_with_i.word_separator = 
 dotnet_naming_style.begins_with_i.capitalization = pascal_case
+
+
+# Suppress all diagnostics in Migrations folder
+[src/**/Migrations/*.cs]
+# Example: suppress all warnings and errors (adjust as needed)
+dotnet_diagnostic.CS*.severity = none
+dotnet_diagnostic.IDE*.severity = none

@@ -1,2 +1,0 @@
-# ChimneyWise
-All business logic

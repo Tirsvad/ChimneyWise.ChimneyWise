@@ -1,0 +1,70 @@
+# ci-di configurations
+# This contains the configuration for the ci-di tool, which is used to automate the development process.
+# It includes settings for Docker, as well as the directory structure for a Clean Architecture solution.
+# Docker.Container.Database: This is the full name of the Docker container that will be used for the database.
+#                            It should include the image name and tag, as well as any necessary environment variables or ports.
+Docker:
+  Container:  
+    Database: 
+    Build: build-stage
+    Tests: tests-stage
+
+# Clean Architecture Solution Configuration
+Directories:
+  - .github
+  - .github/instructions
+  - .github/prompts
+  - .github/agents
+  - docs/quality-criteria
+  - docs/quality-criteria/ooa
+  - docs/quality-criteria/ood
+  - docs/quality-criteria/oop
+  - src
+  - tests
+  - docs
+  - docs/doxygen
+  - docs/adr
+  - docs/use-cases
+ToCopyByForce:
+  - .github/copilot-instructions.md
+  - .github/instructions
+  - .github/prompts
+  - .github/agents
+  - docs/quality-criteria
+ToCopy:
+  - .gitignore
+  - Directory.Build.targets
+  - Directory.Build.props
+  - Directory.Packages.props
+  - global.json
+  - LICENSE
+  - .editorconfig
+  - pull.ps1 
+ToCopyWithDestination:
+  # List of [source, destination] tuples for copying files to specific locations
+  GitHubWorkflows:
+    - [shared/.github/workflows/ci.yml, .github/workflows/ci.yml]
+    - [shared/.github/workflows/static.yml, .github/workflows/static.yml] 
+    - [shared/github-pages/index.html, .github/github-pages/index.html]
+  WebUIAndWebApi:
+    - [shared/tools/docker/webui-webapi/run_tests.sh, tools/docker/run_tests.sh]
+  Docker:
+    - [shared/tools/docker/docker-compose.yml, docker-compose.yml]
+    - [shared/tools/docker/Dockerfile, Dockerfile] 
+CleanArchitectureDomainDirectories:
+  - src/Domain/Entities
+  - src/Domain/Interfaces
+  - src/Domain/ValueObjects
+CleanArchitectureApplicationDirectories:
+  - src/Application/Interfaces
+  - src/Application/Services
+  - src/Application/Managers
+  - src/Application/Helpers
+  - src/Application/DTOs
+  - src/Application/Mappers
+CleanArchitectureInfrastructureDirectories:
+  - src/Infrastructure/Managers
+CleanArchitectureInfrastructureDataDirectories:
+  - src/Infrastructure.Data/Persistents
+  - src/Infrastructure.Data/Persistents/Configurations
+  - src/Infrastructure.Data/Repositories
